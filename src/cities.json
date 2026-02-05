@@ -1,0 +1,60 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Москва",
+                "population": 13000000
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [5590000, -4495000]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Санкт-Петербург",
+                "population": 5600000
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [3378264.2744140625, 8337414.84375]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Новосибирск",
+                "population": 1600000
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [8150000, -5100000]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Екатеринбург",
+                "population": 1500000
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [7100000, -5200000]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Казань",
+                "population": 1300000
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [5900000, -4700000]
+            }
+        }
+    ]
+}
