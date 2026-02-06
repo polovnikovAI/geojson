@@ -1,0 +1,26 @@
+.leaflet-tooltip-own {
+  background-color: rgba(0, 0, 0, 0.8);
+  border: none;
+  color: white;
+  border-radius: 4px;
+  padding: 5px 10px;
+  font-family: sans-serif;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.4);
+}
+
+.leaflet-tooltip-left:before, .leaflet-tooltip-right:before {
+  display: none;
+}
+
+.leaflet-tooltip-pane,
+.leaflet-tooltip {
+  pointer-events: none !important;
+  box-shadow: none !important;
+  transition: none !important;
+  animation: none !important;
+}
+
+.leaflet-tooltip {
+  pointer-events: none !important;
+  transition: none !important; 
+}

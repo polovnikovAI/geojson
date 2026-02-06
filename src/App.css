@@ -5,3 +5,11 @@ body,
     width: 100%;
     height: 100%;
 }
+
+path.leaflet-interactive:focus {
+  outline: none;
+}
+
+.leaflet-container {
+  outline: none;
+}

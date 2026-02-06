@@ -1,60 +1,65 @@
 {
-    "type": "FeatureCollection",
-    "features": [
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Москва",
-                "population": 13000000
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [5590000, -4495000]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Санкт-Петербург",
-                "population": 5600000
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [3378264.2744140625, 8337414.84375]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Новосибирск",
-                "population": 1600000
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [8150000, -5100000]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Екатеринбург",
-                "population": 1500000
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [7100000, -5200000]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "Казань",
-                "population": 1300000
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [5900000, -4700000]
-            }
-        }
-    ]
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": { "name": "Москва", "population": 13149000 },
+      "geometry": { "type": "Point", "coordinates": [37.6173, 55.7558] }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "properties": { "name": "Санкт-Петербург", "population": 5597000 },
+      "geometry": { "type": "Point", "coordinates": [30.3351, 59.9343] }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "properties": { "name": "Новосибирск", "population": 1633000 },
+      "geometry": { "type": "Point", "coordinates": [82.9346, 55.0084] }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "properties": { "name": "Екатеринбург", "population": 1539000 },
+      "geometry": { "type": "Point", "coordinates": [60.6122, 56.8389] }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "properties": { "name": "Казань", "population": 1314000 },
+      "geometry": { "type": "Point", "coordinates": [49.1221, 55.7887] }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "properties": { "name": "Нижний Новгород", "population": 1213000 },
+      "geometry": { "type": "Point", "coordinates": [44.002, 56.3287] }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "properties": { "name": "Красноярск", "population": 1200000 },
+      "geometry": { "type": "Point", "coordinates": [92.8672, 56.0153] }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "properties": { "name": "Челябинск", "population": 1182000 },
+      "geometry": { "type": "Point", "coordinates": [61.4291, 55.154] }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "properties": { "name": "Самара", "population": 1158000 },
+      "geometry": { "type": "Point", "coordinates": [50.1001, 53.2001] }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "properties": { "name": "Уфа", "population": 1157000 },
+      "geometry": { "type": "Point", "coordinates": [55.9678, 54.7351] }
+    }
+  ]
 }
